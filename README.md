@@ -25,7 +25,7 @@ I build end-to-end AI systems that combine **AI Agents, automation, APIs, machin
 
 ## 🛠️ Tech Stack
 
-**AI & ML:** Python • Machine Learning • LLMs • AI Agents
+**AI & ML:** Python • Machine Learning • LLMs • RAG • AI Agents
 
 **Automation:** n8n • Webhooks • REST APIs
 
