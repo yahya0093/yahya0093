@@ -1,44 +1,39 @@
-# Hi, I'm Yahya Zakaria 👋
+# Hi, I'm Yahya Nada 👋
 
-### AI Specialist | AI Agents | n8n Automation | Machine Learning
+### AI Specialist | AI Agents, Workflow Automation & Applied Machine Learning
 
-I build end-to-end AI systems that combine **AI Agents, automation, APIs, machine learning, business data, and custom dashboards** to solve real-world business problems.
+📍 **Al Khobar, Saudi Arabia** · 🔗 [LinkedIn](https://www.linkedin.com/in/yahya-nada/) · 💼 **Open to AI roles** (Saudi Arabia / Remote)
 
-## 🚀 What I Work On
+I design, build, and deploy **production AI systems** — AI agents, RAG/LLM applications, Voice AI, and workflow automation — that plug into real business operations: sales, customer service, marketing, and analytics.
 
-* 🤖 AI Agents & Intelligent Assistants
-* ⚙️ n8n Workflow Automation
-* 🧠 Machine Learning & Predictive Models
-* 💬 AI Sales & Customer Service Systems
-* ☎️ Voice AI Agents
-* 📊 Marketing Intelligence & Analytics
-* 🎯 Customer Retention & Targeting Systems
-* 🔗 API Integrations & Custom Dashboards
+## 🚀 What I Build
+
+- 🤖 **AI Agents** — multi-channel sales & support agents (WhatsApp, Instagram, Messenger)
+- 🧠 **RAG / LangChain** applications with vector databases, embeddings & prompt engineering
+- ☎️ **Voice AI** — outbound AI calling with Retell AI + predictive lead scoring
+- ⚙️ **Workflow Automation** — n8n, Zapier, Make, REST APIs & webhooks
+- 🔗 **CRM & Messaging Integrations** — HubSpot, Salesforce, Zoho, WhatsApp Business API, Telegram Bots, Freshdesk/Freshchat
+- 📊 **Applied ML & Analytics** — Python, SQL/PostgreSQL, predictive modeling, Power BI
 
 ## 💼 Featured Projects
 
-* 🤖 **Multi-Channel AI Sales Agent** — WhatsApp, Instagram & Messenger
-* 💬 **Full AI Customer Service System** — Freshchat, Freshdesk & n8n
-* ☎️ **AI Voice Sales Agent** — Retell AI integration
-* 📊 **AI Marketing Intelligence Platform** — campaign analysis, planning & AI dashboard
-* 🧠 **Customer Prediction & Targeting System** — return prediction, personalized offers & sales-call prioritization
+| Project | What it does | Stack |
+|---|---|---|
+| [Multi-Channel AI Sales Agent](https://github.com/yahya0093/ai-sales-agent) | Qualifies leads, recommends offers, follows up & routes conversions across WhatsApp/Instagram/Messenger | n8n, WATI, Meta APIs, OpenAI |
+| [AI Customer Service Automation](https://github.com/yahya0093/ai-customer-service-automation) | Full support lifecycle: conversations, ticketing, human handoff, resolution follow-up | n8n, Freshchat, Freshdesk, OpenAI, Supabase |
+| [AI Voice Sales & Lead Prioritization](https://github.com/yahya0093/AI-Voice-Sales-Lead-Prioritization-System) | ML lead scoring → automated Retell AI voice calls → post-call analysis & next actions | Python, ML, Retell AI, n8n, WhatsApp |
+| [Enterprise AI Advisory & Analytics Platform](https://github.com/yahya0093/enterprise-ai-advisory-analytics-platform) | Business dashboard + multi-department AI advisors over operational data | Supabase, PostgreSQL, n8n, OpenAI, TypeScript |
 
 ## 🛠️ Tech Stack
 
-**AI & ML:** Python • Machine Learning • LLMs • RAG • AI Agents
+**AI/LLM:** Python · OpenAI · LangChain · RAG · Vector Databases · Embeddings · Fine-tuning · Prompt Engineering · Machine Learning
+**Automation:** n8n · Zapier · Make · REST APIs · Webhooks
+**Backend/Cloud:** FastAPI · Flask · Node.js · Docker · AWS · Azure · GCP · Supabase · PostgreSQL
+**Frontend:** JavaScript · TypeScript · React
+**Business Tools:** HubSpot · Salesforce · Zoho · WhatsApp Business API · Telegram Bots · Retell AI · Freshdesk · Freshchat · Power BI · SQL
 
-**Automation:** n8n • Webhooks • REST APIs
+## 🎯 Currently
 
-**Platforms:** Retell AI • WATI • Freshchat • Freshdesk • WhatsApp • Instagram • Messenger
+AI Specialist building production AI agents and automation in Saudi Arabia. Open to **AI Automation / AI Solutions / Applied AI / AI Agent** roles.
 
-**Data & Backend:** PostgreSQL • SQL • Supabase • Google Sheets
-
-**Analytics:** Custom Dashboards • Predictive Modeling • Customer Segmentation
-
-## 🎯 Focus
-
-Building practical AI systems for:
-
-**Sales • Customer Service • Marketing • Retention • Business Operations**
-
-📍 Saudi Arabia
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/yahya-nada/)
